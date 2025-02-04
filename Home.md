@@ -1,4 +1,4 @@
-# What is Websnippets?
+# What is the Websnippets paradigm?
 Websnippets allow **anonymous** and **authorized** access to REST resources.
 
 # How does it work?
@@ -10,7 +10,7 @@ Websnippets allow **anonymous** and **authorized** access to REST resources.
 
 This allows the anonymous creation of REST resources and their access through the generated keys.
 
-# What's the underlying technology?
-Websnippets can be implemented with any backend technology allowing the creation of REST endpoints.
+# What is the underlying technology?
+Websnippets can be implemented with **any backend technology** allowing the creation of REST endpoints.
 
-The technology used here to showcase the concept is PHP.
+The technology used here to **showcase the concept is PHP**.
