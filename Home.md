@@ -1,14 +1,16 @@
 # What is Websnippets?
-Websnippets allow **anonymous **and **authorized **access to REST resources.
+Websnippets allow **anonymous** and **authorized** access to REST resources.
 
-# How does it work
+# How does it work?
 1. A user creates a REST resource with a POST command and payload
 2. As a response, the server stores the payload and returns the following keys:
-  a. READ Key - any user in the possession of this key can READ the resource
-  b. UPDATE Key - any user in the possession of this key can UPDATE the resource with a new payload
-  c. DELETE Key - any user in the possession of this key can DELETE the resource
+   1. READ Key - any user in the possession of this key can READ the resource
+   2. UPDATE Key - any user in the possession of this key can UPDATE the resource with a new payload
+   3. DELETE Key - any user in the possession of this key can DELETE the resource
+
 This allows the anonymous creation of REST resources and their access through the generated keys.
 
-# What's the underlying technology
+# What's the underlying technology?
 Websnippets can be implemented with any backend technology allowing the creation of REST endpoints.
+
 The technology used here to showcase the concept is PHP.
