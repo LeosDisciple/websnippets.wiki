@@ -1,5 +1,5 @@
 # HTTP codes
-This list contains all error return codes used in Websnippets.
+This list contains all status codes used in Websnippets.
 
 ## 2xx Success
 These codes indicate that the client's request was successfully received, understood, and accepted.
