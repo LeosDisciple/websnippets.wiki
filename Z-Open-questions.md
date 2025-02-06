@@ -21,3 +21,13 @@ Content-Disposition: attachment; filename="example.jpg"
 This header suggests that the content should be treated as an attachment (implying it should be downloaded rather than displayed) and provides a filename for the file when it is saved. If the server includes this header, the client (such as a web browser) typically uses the specified filename when saving the file to disk. If this header is not present, the client might use the last part of the URL or generate a new, arbitrary filename based on other factors.
 
 Therefore, while the filename can be included in the HTTP response headers, it is not a default part of the response and is entirely up to the server's implementation to provide it.
+
+
+## CRUD operations (for user through browser) - Should they be part of the scope
+| Operation  | Purpose  | GUI | Parameters | Return GUI |
+|------------|------------|------------|------------|------------|
+| Create | Upload new file | Upload button | New file | Status, Master GUI |
+| Read | Read existing file | Downloads or displays file in browser | Read URL | Status, File |
+| Update | Update existing file | Link to current file, Upload button | New file | Status, Update GUI, status |
+| Delete | Delete existing file | DELETE | Delete command | Status |
+| Master | All URLs of file | GET | Master URL | 4 URLs (Master, Read, Update, Delete) |
