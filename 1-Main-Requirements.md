@@ -1,7 +1,4 @@
 # Functional requirements
-The framework provides two interfaces:
-1. An API for applications
-2. A browser interface for users
 ## CRUD operations (machine-to-machine API)
 | Operation  | Purpose  | HTTP Method | Parameters | Return |
 |------------|------------|------------|------------|------------|
